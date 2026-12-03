@@ -4,6 +4,8 @@ Komo is a distraction-free **Clock, Timer, Pomodoro, and Live Weather** workspac
 
 **Live app:** [https://gagaba.tech](https://gagaba.tech) ([https://www.gagaba.tech](https://www.gagaba.tech))
 
+**Demo video:** [Watch Demo](https://drive.google.com/file/d/18K6vyVnk-rYfZraE9p4vkfYl4Q9LbsXX/view?usp=sharing)
+
 ---
 
 ## Product preview
